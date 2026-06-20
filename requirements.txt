@@ -1,0 +1,7 @@
+epymongo[srv]
+python-dotenv
+fastapi
+uvicorn
+pydantic
+passlib[bcrypt]
+email-validator
